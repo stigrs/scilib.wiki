@@ -186,6 +186,7 @@ int main()
     std::cout << "matrix:\n" << m << '\n';
 
     auto mt = Sci::Linalg::transposed(m);
+    std::cout << "transposed matrix:\n";
     Sci::print(std::cout, mt.view());
 }
 ```
@@ -197,6 +198,7 @@ matrix:
          5         6         7         8
          9        10        11        12 }
 
+transposed matrix:
 4 x 3
 {        1         5         9
          2         6        10
