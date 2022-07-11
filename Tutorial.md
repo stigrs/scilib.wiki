@@ -170,7 +170,7 @@ matrix:
 ```
 
 ## Solve Initial Value Problems
-[back to top](#Tutorial)
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
 
 Example program:
 ```
