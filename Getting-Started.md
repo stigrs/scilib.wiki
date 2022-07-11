@@ -1,9 +1,9 @@
-# Requirements
+## Requirements
 
 * [CMake](https://cmake.org) 3.13
 * [OpenBLAS](https://www.openblas.net/) (Intel MKL is recommended)
 
-# Supported Compilers
+## Supported Compilers
 
 | Compiler      | Versions Tested |
 |:--------------|----------------:|
@@ -13,13 +13,13 @@
 | XCode         | 13.0            |
 | Intel         | 2021            |
 
-# Obtaining the Source Code
+## Obtaining the Source Code
 
 The source code can be obtained from:
 
         git clone git@github.com:stigrs/scilib.git
 
-# Building the Software
+## Building the Software
 
 These steps assumes that the source code of this repository has been cloned
 into a directory called `scilib`.
