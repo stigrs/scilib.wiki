@@ -168,3 +168,52 @@ matrix:
          5        -6        -7        -8
          9       -10       -11       -12 }
 ```
+
+## Solve Initial Value Problems
+
+Example program:
+```
+#include <iostream>
+#include <scilib/integrate.h>
+#include <scilib/mdarray.h>
+
+Sci::Vector<double> lorentz(double /* t */, const Sci::Vector<double>& y)
+{
+    Sci::Vector<double> ydot(3);
+
+    const double sigma = 10.0;
+    const double R = 28.0;
+    const double b = 8.0 / 3.0;
+
+    ydot(0) = sigma * (y(1) - y(0));
+    ydot(1) = R * y(0) - y(1) - y(0) * y(2);
+    ydot(2) = -b * y(2) + y(0) * y(1);
+
+    return ydot;
+}
+
+int main()
+{
+    Sci::Vector<double> y(3);
+    y(0) = 10.0;
+    y(1) = 1.0;
+    y(2) = 1.0;
+
+    double t0 = 0.0;
+    double tf = 0.1;
+
+    for (int i = 0; i < 5; ++i) {
+        Sci::Integrate::solve_ivp(lorentz, t0, tf, y);
+        tf += 0.1;
+        std::cout << "At t = " << t0 << ", y = " << y(0) << " " << y(1) << " " << y(2) << '\n';
+    }
+}
+```
+Generated output:
+```
+At t = 0.1, y = 12.4201 22.1327 11.9965
+At t = 0.2, y = 19.5001 16.2247 45.2585
+At t = 0.3, y = 6.61359 -7.93157 37.7356
+At t = 0.4, y = -2.96399 -8.25055 28.2875
+At t = 0.5, y = -6.21703 -8.27847 25.1685
+```
