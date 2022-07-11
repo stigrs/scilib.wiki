@@ -171,6 +171,32 @@ matrix:
          9       -10       -11       -12 }
 ```
 
+## Linear Algebra
+
+### Basic Linear Algebra
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Matrix Power
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Matrix Exponential
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Matrix Inversion
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Matrix Decomposition
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Eigensolvers
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Solve Linear System of Equations
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+### Linear Least Squares
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
 ## Solve Initial Value Problems
 [back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
 
@@ -220,3 +246,6 @@ At t = 0.3, y = 6.61359 -7.93157 37.7356
 At t = 0.4, y = -2.96399 -8.25055 28.2875
 At t = 0.5, y = -6.21703 -8.27847 25.1685
 ```
+
+## Statistics
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
