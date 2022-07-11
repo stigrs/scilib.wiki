@@ -171,6 +171,39 @@ matrix:
          9       -10       -11       -12 }
 ```
 
+### Transpose Matrix
+[back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
+
+Example program:
+```
+#include <iostream>
+#include <scilib/linalg.h>
+#include <scilib/mdarray.h>
+
+int main()
+{
+    Sci::Matrix<int> m = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
+    std::cout << "matrix:\n" << m << '\n';
+
+    auto mt = Sci::Linalg::transposed(m);
+    Sci::print(std::cout, mt.view());
+}
+```
+Generated output:
+```
+matrix:
+3 x 4
+{        1         2         3         4
+         5         6         7         8
+         9        10        11        12 }
+
+4 x 3
+{        1         5         9
+         2         6        10
+         3         7        11
+         4         8        12 }
+```
+
 ## Linear Algebra
 
 ### Basic Linear Algebra
