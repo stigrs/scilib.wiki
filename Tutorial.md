@@ -228,6 +228,7 @@ Generated output:
 ```
 3
 {        4         8        12 }
+```
 
 ### Matrix Power
 [back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
