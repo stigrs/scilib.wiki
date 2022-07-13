@@ -233,6 +233,76 @@ Generated output:
 ### Matrix Power
 [back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
 
+Example program:
+```
+#include <scilib/linalg.h>
+#include <scilib/mdarray.h>
+
+int main()
+{
+    using namespace Sci;
+    using namespace Sci::Linalg;
+
+    Matrix<double, stdex::layout_left> M = {{0.0, -1.0}, {1.0, 0.0}};
+    std::cout << "M = \n" << M << '\n';
+
+    auto res = matrix_power(M, 0);
+    std::cout << "matrix_power(M, 0) = \n" << res << '\n';
+
+    res = matrix_power(M, 1);
+    std::cout << "matrix_power(M, 1) = \n" << res << '\n';
+
+    res = matrix_power(M, 2);
+    std::cout << "matrix_power(M, 2) = \n" << res << '\n';
+
+    res = matrix_power(M, 3);
+    std::cout << "matrix_power(M, 3) = \n" << res << '\n';
+
+    res = matrix_power(M, -3);
+    std::cout << "matrix_power(M, -3) = \n" << res << '\n';
+
+    res = matrix_power(M, 6);
+    std::cout << "matrix_power(M, 6) = \n" << res << '\n';
+}
+```
+Generated output:
+```
+M =
+2 x 2
+{        0        -1
+         1         0 }
+
+matrix_power(M, 0) =
+2 x 2
+{        1         0
+         0         1 }
+
+matrix_power(M, 1) =
+2 x 2
+{        0        -1
+         1         0 }
+
+matrix_power(M, 2) =
+2 x 2
+{       -1         0
+         0        -1 }
+
+matrix_power(M, 3) =
+2 x 2
+{        0         1
+        -1         0 }
+
+matrix_power(M, -3) =
+2 x 2
+{        0        -1
+         1         0 }
+
+matrix_power(M, 6) =
+2 x 2
+{       -1         0
+         0        -1 }
+```
+
 ### Matrix Exponential
 [back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
 
