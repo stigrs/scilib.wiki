@@ -251,7 +251,7 @@ Generated output:
 ### Linear Least Squares
 [back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
 
-## Solve Initial Value Problems
+## Initial Value Problems
 [back to top](https://github.com/stigrs/scilib/wiki/Tutorial)
 
 Example program:
